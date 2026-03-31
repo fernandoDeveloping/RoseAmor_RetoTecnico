@@ -1,0 +1,18 @@
+# ==========================================
+# Requisitos del Proyecto RoseAmor
+# Python 3.12+
+# ==========================================
+
+# --- 1. Backend API (FastAPI) ---
+fastapi>=0.100.0
+uvicorn>=0.23.0
+pydantic>=2.0.0
+
+# --- 2. Frontend y Orquestación (Streamlit) ---
+streamlit>=1.25.0
+requests>=2.31.0
+pandas>=2.0.0
+
+# --- 3. Base de Datos y ETL ---
+pymysql>=1.1.0
+cryptography>=41.0.0  # Necesario para autenticación moderna de MySQL

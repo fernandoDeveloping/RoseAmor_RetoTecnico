@@ -1,0 +1,53 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
+venv/
+.env/
+.venv/
+
+# Variables de entorno
+.env
+.env.*
+
+# Archivos de configuración sensibles
+*.pem
+*.key
+
+# Logs
+*.log
+
+# Archivos de base de datos locales
+*.sqlite3
+*.db
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# VS Code / IDEs
+.vscode/
+.idea/
+
+# Archivos temporales de Streamlit
+.streamlit/
+
+# Archivos de Python build
+build/
+dist/
+*.egg-info/
+
+# Caché de pytest
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Archivos CSV grandes (opcional, si no quieres subir datos crudos)
+data/*.csv
+
+# Archivos temporales
+tmp/
+temp/
